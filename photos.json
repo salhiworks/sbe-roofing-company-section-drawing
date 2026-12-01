@@ -1,0 +1,294 @@
+{
+  "about": "The bundled photographs of this starter: real stock photographs from Pexels, under the Pexels licence (not MIT) — see PHOTOS.md. `master` names the original file, kept outside the repository (the collection's git-ignored masters/ folder); `crop` and `retouch` are in the original's pixels. scripts/process-photos.mjs turns each into public/photos/<id>-<width>.avif|webp and src/site/photos.generated.ts. Retouching is non-generative only: a light blur over a small brand mark or printed label.",
+  "photos": [
+    {
+      "id": "hero-slate",
+      "master": "pexels-37771658.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 37771658,
+        "page": "https://www.pexels.com/photo/slate-rooftop-with-green-shuttered-dormers-37771658/",
+        "photographer": "Michaela St",
+        "profile": "https://www.pexels.com/@michaela-st-3448542/"
+      },
+      "use": "Home page main photograph, desktop and tablet (2.4:1).",
+      "crop": {
+        "left": 0,
+        "top": 1300,
+        "width": 5472,
+        "height": 2280
+      },
+      "widths": [
+        640,
+        1024,
+        1600,
+        2400
+      ],
+      "alt": "A natural slate roof laid in overlapping rounded courses, with a small dormer with green shutters set into it."
+    },
+    {
+      "id": "hero-slate-43",
+      "master": "pexels-37771658.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 37771658,
+        "page": "https://www.pexels.com/photo/slate-rooftop-with-green-shuttered-dormers-37771658/",
+        "photographer": "Michaela St",
+        "profile": "https://www.pexels.com/@michaela-st-3448542/"
+      },
+      "use": "Home page main photograph on phones (4:3 crop around the dormer).",
+      "crop": {
+        "left": 2600,
+        "top": 1300,
+        "width": 2872,
+        "height": 2154
+      },
+      "widths": [
+        480,
+        960,
+        1440
+      ],
+      "alt": "A natural slate roof laid in overlapping rounded courses, with a small dormer with green shutters set into it."
+    },
+    {
+      "id": "slate-dormers",
+      "master": "pexels-37771658.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 37771658,
+        "page": "https://www.pexels.com/photo/slate-rooftop-with-green-shuttered-dormers-37771658/",
+        "photographer": "Michaela St",
+        "profile": "https://www.pexels.com/@michaela-st-3448542/"
+      },
+      "use": "Demonstration project \"Slate roof with two vent dormers\".",
+      "widths": [
+        480,
+        960,
+        1600
+      ],
+      "alt": "A slate roof with two small dormers, each with a pink-painted gable and green wooden shutters."
+    },
+    {
+      "id": "slate-fishscale",
+      "master": "pexels-20764049.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 20764049,
+        "page": "https://www.pexels.com/photo/birdhouse-on-house-rooftop-20764049/",
+        "photographer": "Michaela St",
+        "profile": "https://www.pexels.com/@michaela-st-3448542/"
+      },
+      "use": "Demonstration project \"A slate-hung dormer\".",
+      "widths": [
+        480,
+        960,
+        1600
+      ],
+      "alt": "Blue-grey slates laid in curved courses around a small slate-hung dormer with a red-trimmed gable."
+    },
+    {
+      "id": "slate-mansard",
+      "master": "pexels-4913431.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 4913431,
+        "page": "https://www.pexels.com/photo/facade-of-building-with-brick-wall-4913431/",
+        "photographer": "Maria Orlova",
+        "profile": "https://www.pexels.com/@orlovamaria/"
+      },
+      "use": "Service: roof inspections.",
+      "crop": {
+        "left": 0,
+        "top": 100,
+        "width": 3000,
+        "height": 2250
+      },
+      "widths": [
+        480,
+        960,
+        1600
+      ],
+      "alt": "A slate mansard roof with tall dormer windows and a slate-hung chimney above a brick and flint wall."
+    },
+    {
+      "id": "mossy-roof",
+      "master": "pexels-4916165.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 4916165,
+        "page": "https://www.pexels.com/photo/aged-residential-house-exteriors-under-light-sky-4916165/",
+        "photographer": "Maria Orlova",
+        "profile": "https://www.pexels.com/@orlovamaria/"
+      },
+      "use": "Service: roof repairs.",
+      "crop": {
+        "left": 0,
+        "top": 1100,
+        "width": 3000,
+        "height": 2250
+      },
+      "widths": [
+        480,
+        960,
+        1600
+      ],
+      "alt": "A weathered roof with moss along its slates, a brick chimney and the gable of a timber-framed house below."
+    },
+    {
+      "id": "roofer-tiling",
+      "master": "pexels-31771166.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 31771166,
+        "page": "https://www.pexels.com/photo/roofer-working-on-new-house-roof-installation-31771166/",
+        "photographer": "Clément Proust",
+        "profile": "https://www.pexels.com/@clement-proust-363898785/"
+      },
+      "use": "Service: roof replacement; demonstration project \"Plain clay tiles on new battens\" (second photograph).",
+      "crop": {
+        "left": 0,
+        "top": 1500,
+        "width": 4672,
+        "height": 3504
+      },
+      "retouch": [
+        {
+          "left": 1480,
+          "top": 2200,
+          "width": 240,
+          "height": 380,
+          "blur": 14,
+          "why": "printed brand name on a cardboard box"
+        },
+        {
+          "left": 3960,
+          "top": 2450,
+          "width": 360,
+          "height": 190,
+          "blur": 10,
+          "why": "brand colours and mark on a cordless drill"
+        }
+      ],
+      "widths": [
+        480,
+        960,
+        1600
+      ],
+      "alt": "A roofer, seen from behind, laying red plain tiles on new timber battens, with stacks of tiles waiting further up the slope."
+    },
+    {
+      "id": "tiles-on-battens",
+      "master": "pexels-31763541.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 31763541,
+        "page": "https://www.pexels.com/photo/roof-installation-with-terracotta-tiles-in-progress-31763541/",
+        "photographer": "Clément Proust",
+        "profile": "https://www.pexels.com/@clement-proust-363898785/"
+      },
+      "use": "Demonstration project \"Plain clay tiles on new battens\" (cover).",
+      "crop": {
+        "left": 1100,
+        "top": 2450,
+        "width": 3572,
+        "height": 2381
+      },
+      "widths": [
+        480,
+        960,
+        1600
+      ],
+      "alt": "New red plain tiles laid in stepped courses over pale timber battens, with stacks of tiles ready on the bare battens."
+    },
+    {
+      "id": "chimney-stacks",
+      "master": "pexels-36137712.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 36137712,
+        "page": "https://www.pexels.com/photo/chimney-with-birds-perched-on-roof-36137712/",
+        "photographer": "Cara Denison",
+        "profile": "https://www.pexels.com/@cara-denison-886614634/"
+      },
+      "use": "Service: leadwork and chimneys; demonstration project \"Chimney stacks on a slate roof\".",
+      "crop": {
+        "left": 200,
+        "top": 0,
+        "width": 3767,
+        "height": 2825
+      },
+      "widths": [
+        480,
+        960,
+        1600
+      ],
+      "alt": "Three brick chimney stacks with clay pots rising from a grey slate roof behind a stone balustrade, under an overcast sky."
+    },
+    {
+      "id": "eaves-rain",
+      "master": "pexels-2663254.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 2663254,
+        "page": "https://www.pexels.com/photo/photo-of-roof-while-raining-2663254/",
+        "photographer": "Adrien Olichon",
+        "profile": "https://www.pexels.com/@adrien-olichon-1257089/"
+      },
+      "use": "Service: gutters and roofline; demonstration project \"Tiled eaves in the rain\".",
+      "crop": {
+        "left": 333,
+        "top": 0,
+        "width": 5333,
+        "height": 4000
+      },
+      "widths": [
+        480,
+        960,
+        1600
+      ],
+      "alt": "Rain running down red clay tiles and dripping from the eaves into the gutter below."
+    },
+    {
+      "id": "stripped-roof",
+      "master": "pexels-31763534.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 31763534,
+        "page": "https://www.pexels.com/photo/rustic-roof-renovation-with-chimney-and-ladder-31763534/",
+        "photographer": "Clément Proust",
+        "profile": "https://www.pexels.com/@clement-proust-363898785/"
+      },
+      "use": "About page photograph; demonstration project \"A roof stripped to its laths\".",
+      "crop": {
+        "left": 0,
+        "top": 700,
+        "width": 4672,
+        "height": 6229
+      },
+      "widths": [
+        480,
+        960,
+        1440
+      ],
+      "alt": "A pitched roof stripped of its covering down to the timber laths, with a rendered chimney stack and a ladder against the eaves."
+    },
+    {
+      "id": "rooftops",
+      "master": "pexels-11827651.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 11827651,
+        "page": "https://www.pexels.com/photo/houses-with-chimneys-11827651/",
+        "photographer": "Zekai Zhu",
+        "profile": "https://www.pexels.com/@zekai-zhu-214984943/"
+      },
+      "use": "Service areas page.",
+      "widths": [
+        640,
+        1280,
+        2000
+      ],
+      "alt": "Tiled and slate rooftops crowded with chimney stacks and pots under a grey sky."
+    }
+  ]
+}
